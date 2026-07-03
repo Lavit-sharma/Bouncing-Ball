@@ -1,0 +1,30 @@
+#bounce{
+    width:100px;
+    height:100px;
+    background-color: red;
+    border-radius: 50%;
+    border: 3px solid black;
+    animation: myani 0.7s infinite  both ease-in-out alternate; 
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: yellow;
+}
+#head{
+    font-size: 50px;
+}
+@keyframes myani{
+    from{
+        transform: translateY(-200px);
+        
+    }
+    to{
+        transform: translateY(0px);
+        box-shadow:1px 60px 60px  black;
+    }
+}
